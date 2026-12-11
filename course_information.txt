@@ -1,0 +1,101 @@
+CourseID,CourseName,Credits,Intake,Instructor,ExaminationDate
+C101,Algorithms,4,November,Dr. Brown,11/5/2026
+C102,Artificial Intelligence,2,September,Dr. Lee,9/30/2026
+C103,Biology,2,September,Dr. Johnson,9/5/2026
+C104,Chemistry,3,March,Dr. Lee,3/25/2026
+C105,Operating Systems,2,March,Dr. Brown,3/5/2026
+C106,Artificial Intelligence,4,September,Prof. Davis,9/15/2026
+C107,English Composition,4,March,Prof. Chen,3/20/2026
+C108,Literature,3,November,Dr. Kumar,11/25/2026
+C109,Software Engineering,2,November,Prof. Davis,11/10/2026
+C110,Literature,3,September,Prof. Davis,9/25/2026
+C111,Database Systems,2,September,Prof. Chen,9/10/2026
+C112,English Composition,2,March,Prof. Chen,3/15/2026
+C113,Data Structures,4,November,Dr. Kumar,11/20/2026
+C114,Software Engineering,4,November,Dr. Miller,11/15/2026
+C115,Cybersecurity,3,September,Dr. Lee,9/20/2026
+C116,Operating Systems,3,November,Prof. Chen,11/30/2026
+C117,Cybersecurity,2,September,Dr. Brown,9/28/2026
+C118,Software Engineering,2,March,Dr. Miller,3/10/2026
+C119,Philosophy,4,November,Dr. Kumar,11/8/2026
+C120,Machine Learning,3,November,Prof. Chen,11/28/2026
+C121,Computer Science,3,March,Prof. Davis,3/18/2026
+C122,Mathematics,4,September,Prof. Smith,9/12/2026
+C123,Operating Systems,2,November,Dr. Miller,11/18/2026
+C124,Mathematics,3,September,Prof. Davis,9/22/2026
+C125,Mathematics,2,September,Prof. Chen,9/8/2026
+C126,Cybersecurity,2,March,Prof. Chen,3/28/2026
+C127,History,4,November,Dr. Johnson,11/12/2026
+C128,Mathematics,2,March,Prof. Davis,3/8/2026
+C129,Software Engineering,4,September,Dr. Brown,9/18/2026
+C130,History,4,September,Dr. Kumar,9/14/2026
+C131,Cybersecurity,4,March,Dr. Johnson,3/22/2026
+C132,Physics,3,March,Prof. Smith,3/12/2026
+C133,Physics,3,September,Dr. Lee,9/26/2026
+C134,Data Structures,4,March,Dr. Johnson,3/17/2026
+C135,Biology,2,September,Dr. Miller,9/7/2026
+C136,Artificial Intelligence,4,September,Dr. Brown,9/24/2026
+C137,Algorithms,3,September,Dr. Lee,9/16/2026
+C138,Cybersecurity,3,November,Dr. Johnson,11/22/2026
+C139,Economics,3,November,Dr. Miller,11/14/2026
+C140,Philosophy,4,November,Dr. Miller,11/26/2026
+C141,English Composition,4,September,Dr. Lee,9/19/2026
+C142,Networking,3,November,Prof. Smith,11/16/2026
+C143,Biology,4,November,Dr. Miller,11/24/2026
+C144,Mathematics,3,September,Dr. Kumar,9/11/2026
+C145,Cybersecurity,4,November,Dr. Brown,11/19/2026
+C146,Cybersecurity,2,September,Prof. Smith,9/29/2026
+C147,Philosophy,4,March,Prof. Chen,3/14/2026
+C148,English Composition,2,March,Dr. Brown,3/6/2026
+C149,English Composition,2,March,Dr. Miller,3/26/2026
+C150,Literature,4,March,Dr. Kumar,3/19/2026
+C151,Philosophy,2,September,Dr. Miller,9/13/2026
+C152,Computer Science,2,November,Prof. Chen,11/7/2026
+C153,Data Structures,3,March,Dr. Brown,3/11/2026
+C154,Networking,4,September,Dr. Miller,9/17/2026
+C155,Operating Systems,3,March,Dr. Lee,3/27/2026
+C156,Economics,3,March,Prof. Davis,3/13/2026
+C157,Operating Systems,2,November,Prof. Davis,11/29/2026
+C158,Computer Science,3,November,Dr. Brown,11/9/2026
+C159,Literature,3,September,Prof. Smith,9/21/2026
+C160,English Composition,3,March,Dr. Johnson,3/23/2026
+C161,History,2,November,Prof. Chen,11/13/2026
+C162,Philosophy,3,September,Prof. Chen,9/27/2026
+C163,Economics,2,March,Prof. Chen,3/7/2026
+C164,English Composition,2,November,Prof. Davis,11/17/2026
+C165,Artificial Intelligence,4,September,Prof. Davis,9/23/2026
+C166,History,3,September,Dr. Kumar,9/9/2026
+C167,Software Engineering,3,November,Dr. Miller,11/21/2026
+C168,Networking,4,November,Dr. Johnson,11/27/2026
+C169,Computer Science,4,November,Dr. Lee,11/6/2026
+C170,Statistics,4,November,Prof. Davis,11/23/2026
+C171,Cybersecurity,4,November,Dr. Miller,11/11/2026
+C172,Chemistry,2,September,Dr. Johnson,9/4/2026
+C173,Computer Science,2,September,Prof. Smith,9/2/2026
+C174,Computer Science,3,March,Dr. Brown,3/9/2026
+C175,Physics,2,September,Dr. Kumar,9/1/2026
+C176,Economics,2,March,Dr. Lee,3/24/2026
+C177,Statistics,2,March,Dr. Miller,3/16/2026
+C178,English Composition,2,September,Prof. Davis,9/3/2026
+C179,English Composition,3,September,Dr. Kumar,9/6/2026
+C180,Software Engineering,4,March,Prof. Chen,3/21/2026
+C181,Statistics,3,September,Dr. Miller,9/30/2026
+C182,Statistics,4,September,Dr. Johnson,08/05/2026
+C183,English Composition,4,September,Dr. Brown,05/12/2026
+C184,Database Systems,3,November,Dr. Lee,11/4/2026
+C185,Data Structures,4,November,Dr. Johnson,11/3/2026
+C186,Machine Learning,4,September,Dr. Lee,01/15/2026
+C187,Statistics,3,March,Dr. Brown,3/29/2026
+C188,Literature,4,November,Dr. Kumar,11/2/2026
+C189,Data Structures,3,September,Dr. Lee,03/25/2026
+C190,Statistics,2,September,Dr. Lee,05/25/2026
+C191,Software Engineering,3,March,Dr. Johnson,3/30/2026
+C192,Cybersecurity,4,November,Dr. Brown,11/1/2026
+C193,Artificial Intelligence,4,September,Prof. Smith,07/03/2026
+C194,Data Structures,3,September,Dr. Miller,04/14/2026
+C195,Philosophy,4,September,Dr. Lee,09/30/2026
+C196,Computer Science,2,November,Dr. Johnson,11/30/2026
+C197,Statistics,4,September,Prof. Chen,08/03/2026
+C198,English Composition,3,March,Dr. Johnson,3/31/2026
+C199,Networking,3,March,Prof. Davis,02/12/2026
+C200,Physics,3,September,Dr. Miller,09/24/2026

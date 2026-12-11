@@ -1,0 +1,2 @@
+EnrollmentID,StudentID,FirstName,LastName,EnrollmentDate,CGPA,FailedCourses,Status
+ENR1764819905360,S002,George,Wilson,2025-12-04 11:45:05,3.31,1,Enrolled

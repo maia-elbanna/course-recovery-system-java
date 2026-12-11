@@ -1,0 +1,17 @@
+username,password,role,status,email
+admin01,Admin@Secure01,Admin,Active,admin01@mail.com
+admin02,Admin@Secure02,Admin,Active,admin02@mail.com
+admin04,Admin@Secure04,Admin,Active,admin04@mail.com
+admin05,Admin@Secure05,Admin,Inactive,admin05@mail.com
+admin06,Admin@Secure06,Admin,Active,admin06@mail.com
+admin07,Admin@Secure07,Admin,Active,admin07@mail.com
+admin08,Admin@Secure08,Admin,Active,admin08@mail.com
+admin09,Admin@Secure09,Admin,Active,admin09@mail.com
+officer02,Officer@Secure02,Officer,Active,office02r@gmail.com
+officer03,Officer@Secure03,Officer,Active,officer03@gmail.com
+officer04,Officer@Secure04,Officer,Active,officer04@gmail.com
+officer05,Officer@Secure05,Officer,Active,officer05@gmail.com
+officer06,Officer@Secure06,Officer,Active,officer06@gmail.com
+officer07,Officer@Secure07,Officer,Active,officer07@gmail.com
+officer08,Officer@Secure08,Officer,Active,officer08@gmail.com
+officer09,Officer@Secure09,Officer,Active,officer09@gmail.com

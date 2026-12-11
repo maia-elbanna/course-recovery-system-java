@@ -1,0 +1,24 @@
+# Compiled output
+*.class
+out/
+build/
+dist/
+bin/
+target/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+nbproject/private/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and secrets
+*.log
+.env

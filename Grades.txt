@@ -1,0 +1,1315 @@
+StudentID,CourseID,Component,Grade,Resit
+S001,C101,Assignment,A,0
+S001,C101,Final Exam,B+,0
+S001,C101,Practical Test,A-,0
+S001,C113,Assignment,B,0
+S001,C113,Final Exam,B+,0
+S001,C113,Practical Test,A,0
+S001,C120,Assignment,A-,0
+S001,C120,Final Exam,A,0
+S001,C120,Practical Test,B+,0
+S001,C152,Assignment,B+,0
+S001,C152,Final Exam,B,0
+S001,C152,Practical Test,A-,0
+S001,C158,Assignment,A,0
+S001,C158,Final Exam,A-,0
+S001,C158,Practical Test,B+,0
+S002,C108,Assignment,B+,0
+S002,C108,Final Exam,A-,0
+S002,C108,Class Test,A,0
+S002,C110,Assignment,A,0
+S002,C110,Final Exam,B+,0
+S002,C110,Class Test,F,1
+S002,C150,Assignment,B,0
+S002,C150,Final Exam,B+,0
+S002,C150,Class Test,A,0
+S002,C159,Assignment,A-,0
+S002,C159,Final Exam,A,0
+S002,C159,Class Test,B+,0
+S003,C122,Assignment,A,0
+S003,C122,Final Exam,A-,0
+S003,C122,Class Test,A,0
+S003,C124,Assignment,B+,0
+S003,C124,Final Exam,A,0
+S003,C124,Class Test,D,1
+S003,C125,Assignment,A-,0
+S003,C125,Final Exam,B+,0
+S003,C125,Class Test,F,1
+S003,C144,Assignment,A,0
+S003,C144,Final Exam,A-,0
+S003,C144,Class Test,B+,0
+S003,C170,Assignment,B+,0
+S003,C170,Final Exam,A,0
+S003,C170,Class Test,A-,0
+S004,C119,Assignment,B+,0
+S004,C119,Final Exam,A-,0
+S004,C119,Class Test,A,0
+S004,C140,Assignment,A,0
+S004,C140,Final Exam,B+,0
+S004,C140,Class Test,A-,0
+S004,C147,Assignment,B,0
+S004,C147,Final Exam,B+,0
+S004,C147,Class Test,A,0
+S004,C151,Assignment,A-,0
+S004,C151,Final Exam,A,0
+S004,C151,Class Test,B+,0
+S005,C101,Assignment,C+,0
+S005,C101,Final Exam,B-,0
+S005,C101,Class Test,C,0
+S005,C125,Assignment,B,0
+S005,C125,Final Exam,C+,0
+S005,C125,Class Test,D,1
+S005,C146,Assignment,C+,0
+S005,C146,Final Exam,B,0
+S005,C146,Class Test,C+,0
+S005,C101,Assignment,B-,0
+S005,C101,Final Exam,C+,0
+S005,C101,Class Test,B,0
+S005,C177,Assignment,C,0
+S005,C177,Final Exam,B-,0
+S005,C177,Class Test,C+,0
+S006,C106,Assignment,B+,0
+S006,C106,Final Exam,A-,0
+S006,C106,Practical Test,A,0
+S006,C108,Assignment,A,0
+S006,C108,Final Exam,B+,0
+S006,C108,Practical Test,F,2
+S006,C135,Assignment,B,0
+S006,C135,Final Exam,B+,0
+S006,C135,Practical Test,A,0
+S006,C190,Assignment,A-,0
+S006,C190,Final Exam,A,0
+S006,C190,Practical Test,B+,0
+S006,C184,Assignment,B+,0
+S006,C184,Final Exam,A-,0
+S006,C184,Practical Test,A,0
+S007,C107,Assignment,A-,0
+S007,C107,Final Exam,B,0
+S007,C107,Class Test,B+,0
+S007,C130,Assignment,B,0
+S007,C130,Final Exam,B+,0
+S007,C130,Class Test,A-,0
+S007,C138,Assignment,A,0
+S007,C138,Final Exam,B,0
+S007,C138,Class Test,B+,0
+S007,C165,Assignment,B+,0
+S007,C165,Final Exam,A-,0
+S007,C165,Class Test,A,0
+S008,C108,Assignment,C,0
+S008,C108,Final Exam,B-,0
+S008,C108,Practical Test,B,0
+S008,C135,Assignment,C+,0
+S008,C135,Final Exam,B,0
+S008,C135,Practical Test,F,2
+S008,C164,Assignment,B,0
+S008,C164,Final Exam,C+,0
+S008,C164,Practical Test,B-,0
+S008,C190,Assignment,F,1
+S008,C190,Final Exam,F,1
+S008,C190,Practical Test,F,3
+S008,C184,Assignment,C,0
+S008,C184,Final Exam,B-,0
+S008,C184,Practical Test,B,0
+S008,C155,Assignment,D,1
+S008,C155,Final Exam,C+,0
+S008,C155,Practical Test,B-,0
+S008,C137,Assignment,B-,0
+S008,C137,Final Exam,D,2
+S008,C137,Practical Test,C+,0
+S008,C102,Assignment,C,0
+S008,C102,Final Exam,F,1
+S008,C102,Practical Test,B-,0
+S009,C109,Assignment,A,0
+S009,C109,Final Exam,A-,0
+S009,C109,Practical Test,A,0
+S009,C124,Assignment,B+,0
+S009,C124,Final Exam,A,0
+S009,C124,Practical Test,A-,0
+S009,C141,Assignment,A-,0
+S009,C141,Final Exam,B+,0
+S009,C141,Practical Test,A,0
+S009,C170,Assignment,B,0
+S009,C170,Final Exam,B+,0
+S009,C170,Practical Test,A-,0
+S009,C132,Assignment,A,0
+S009,C132,Final Exam,A-,0
+S009,C132,Practical Test,A,0
+S010,C110,Assignment,B-,0
+S010,C110,Final Exam,C+,0
+S010,C110,Practical Test,B-,0
+S010,C137,Assignment,C+,0
+S010,C137,Final Exam,B,0
+S010,C137,Practical Test,F,2
+S010,C173,Assignment,B,0
+S010,C173,Final Exam,C+,0
+S010,C173,Practical Test,B-,0
+S010,C196,Assignment,C+,0
+S010,C196,Final Exam,B-,0
+S010,C196,Practical Test,B,0
+S010,C152,Assignment,B-,0
+S010,C152,Final Exam,C+,0
+S010,C152,Practical Test,F,3
+S011,C111,Assignment,B,0
+S011,C111,Final Exam,B+,0
+S011,C111,Practical Test,A-,0
+S011,C113,Assignment,B+,0
+S011,C113,Final Exam,A-,0
+S011,C113,Practical Test,A,0
+S011,C126,Assignment,A-,0
+S011,C126,Final Exam,A,0
+S011,C126,Practical Test,B+,0
+S011,C151,Assignment,B,0
+S011,C151,Final Exam,B+,0
+S011,C151,Practical Test,A-,0
+S011,C190,Assignment,A,0
+S011,C190,Final Exam,B+,0
+S011,C190,Practical Test,A-,0
+S012,C112,Assignment,C+,0
+S012,C112,Final Exam,B,0
+S012,C112,Practical Test,B-,0
+S012,C135,Assignment,B,0
+S012,C135,Final Exam,C+,0
+S012,C135,Practical Test,F,2
+S012,C151,Assignment,B-,0
+S012,C151,Final Exam,C+,0
+S012,C151,Practical Test,B-,0
+S012,C184,Assignment,C+,0
+S012,C184,Final Exam,B-,0
+S012,C184,Practical Test,B,0
+S012,C190,Assignment,B,0
+S012,C190,Final Exam,C+,0
+S012,C190,Practical Test,B-,0
+S013,C113,Assignment,B+,0
+S013,C113,Final Exam,A-,0
+S013,C113,Practical Test,A,0
+S013,C126,Assignment,A-,0
+S013,C126,Final Exam,A,0
+S013,C126,Practical Test,B+,0
+S013,C151,Assignment,B,0
+S013,C151,Final Exam,B+,0
+S013,C151,Practical Test,A-,0
+S013,C164,Assignment,A,0
+S013,C164,Final Exam,B+,0
+S013,C164,Practical Test,A-,0
+S013,C190,Assignment,B+,0
+S013,C190,Final Exam,A-,0
+S013,C190,Practical Test,A,0
+S014,C114,Assignment,A,0
+S014,C114,Final Exam,B+,0
+S014,C114,Class Test,A-,0
+S014,C133,Assignment,B+,0
+S014,C133,Final Exam,A-,0
+S014,C133,Class Test,F,2
+S014,C143,Assignment,A-,0
+S014,C143,Final Exam,A,0
+S014,C143,Class Test,B+,0
+S014,C150,Assignment,B,0
+S014,C150,Final Exam,B+,0
+S014,C150,Class Test,A-,0
+S014,C163,Assignment,A,0
+S014,C163,Final Exam,B+,0
+S014,C163,Class Test,A-,0
+S015,C115,Assignment,B,0
+S015,C115,Final Exam,B+,0
+S015,C115,Practical Test,A-,0
+S015,C123,Assignment,A-,0
+S015,C123,Final Exam,A,0
+S015,C123,Practical Test,B+,0
+S015,C126,Assignment,B+,0
+S015,C126,Final Exam,A-,0
+S015,C126,Practical Test,A,0
+S015,C135,Assignment,A,0
+S015,C135,Final Exam,B+,0
+S015,C135,Practical Test,A-,0
+S015,C151,Assignment,B+,0
+S015,C151,Final Exam,A-,0
+S015,C151,Practical Test,A,0
+S016,C116,Assignment,B+,0
+S016,C116,Final Exam,A-,0
+S016,C116,Class Test,A,0
+S016,C119,Assignment,A,0
+S016,C119,Final Exam,B+,0
+S016,C119,Class Test,A-,0
+S016,C121,Assignment,B,0
+S016,C121,Final Exam,B+,0
+S016,C121,Class Test,A,0
+S016,C132,Assignment,A-,0
+S016,C132,Final Exam,A,0
+S016,C132,Class Test,B+,0
+S016,C136,Assignment,B+,0
+S016,C136,Final Exam,A-,0
+S016,C136,Class Test,A,0
+S017,C117,Assignment,A-,0
+S017,C117,Final Exam,B,0
+S017,C117,Class Test,B+,0
+S017,C130,Assignment,B,0
+S017,C130,Final Exam,B+,0
+S017,C130,Class Test,A-,0
+S017,C131,Assignment,A,0
+S017,C131,Final Exam,B,0
+S017,C131,Class Test,B+,0
+S017,C138,Assignment,B+,0
+S017,C138,Final Exam,A-,0
+S017,C138,Class Test,A,0
+S017,C165,Assignment,A-,0
+S017,C165,Final Exam,B,0
+S017,C165,Class Test,B+,0
+S018,C118,Assignment,A,0
+S018,C118,Final Exam,A-,0
+S018,C118,Class Test,A,0
+S018,C122,Assignment,B+,0
+S018,C122,Final Exam,A,0
+S018,C122,Class Test,F,2
+S018,C127,Assignment,A-,0
+S018,C127,Final Exam,B+,0
+S018,C127,Class Test,A,0
+S018,C128,Assignment,B,0
+S018,C128,Final Exam,B+,0
+S018,C128,Class Test,A-,0
+S018,C134,Assignment,A,0
+S018,C134,Final Exam,B+,0
+S018,C134,Class Test,A-,0
+S019,C119,Assignment,B+,0
+S019,C119,Final Exam,A-,0
+S019,C119,Class Test,A,0
+S019,C121,Assignment,A,0
+S019,C121,Final Exam,B+,0
+S019,C121,Class Test,A-,0
+S019,C132,Assignment,B,0
+S019,C132,Final Exam,B+,0
+S019,C132,Class Test,A,0
+S019,C136,Assignment,A-,0
+S019,C136,Final Exam,A,0
+S019,C136,Class Test,B+,0
+S019,C154,Assignment,B+,0
+S019,C154,Final Exam,A-,0
+S019,C154,Class Test,A,0
+S020,C120,Assignment,B,0
+S020,C120,Final Exam,C+,0
+S020,C120,Practical Test,B-,0
+S020,C135,Assignment,C+,0
+S020,C135,Final Exam,B,0
+S020,C135,Practical Test,F,2
+S020,C140,Assignment,B,0
+S020,C140,Final Exam,C+,0
+S020,C140,Practical Test,B-,0
+S020,C171,Assignment,C+,0
+S020,C171,Final Exam,B-,0
+S020,C171,Practical Test,B,0
+S020,C191,Assignment,B-,0
+S020,C191,Final Exam,C+,0
+S020,C191,Practical Test,F,3
+S020,C103,Assignment,D,1
+S020,C103,Final Exam,C+,0
+S020,C103,Practical Test,B-,0
+S020,C135,Assignment,B-,0
+S020,C135,Final Exam,D,2
+S020,C135,Practical Test,C+,0
+S020,C172,Assignment,C,0
+S020,C172,Final Exam,F,1
+S020,C172,Practical Test,B-,0
+S021,C121,Assignment,B+,0
+S021,C121,Final Exam,A-,0
+S021,C121,Class Test,A,0
+S021,C136,Assignment,A,0
+S021,C136,Final Exam,B+,0
+S021,C136,Class Test,A-,0
+S021,C154,Assignment,B,0
+S021,C154,Final Exam,B+,0
+S021,C154,Class Test,A,0
+S021,C175,Assignment,A-,0
+S021,C175,Final Exam,A,0
+S021,C175,Class Test,B+,0
+S021,C185,Assignment,B+,0
+S021,C185,Final Exam,A-,0
+S021,C185,Class Test,A,0
+S022,C122,Assignment,A,0
+S022,C122,Final Exam,A-,0
+S022,C122,Class Test,A,0
+S022,C127,Assignment,B+,0
+S022,C127,Final Exam,A,0
+S022,C127,Class Test,A-,0
+S022,C128,Assignment,A-,0
+S022,C128,Final Exam,B+,0
+S022,C128,Class Test,A,0
+S022,C134,Assignment,B,0
+S022,C134,Final Exam,B+,0
+S022,C134,Class Test,A-,0
+S022,C155,Assignment,A,0
+S022,C155,Final Exam,B+,0
+S022,C155,Class Test,A-,0
+S023,C123,Assignment,A-,0
+S023,C123,Final Exam,A,0
+S023,C123,Practical Test,B+,0
+S023,C126,Assignment,B,0
+S023,C126,Final Exam,B+,0
+S023,C126,Practical Test,A-,0
+S023,C135,Assignment,A,0
+S023,C135,Final Exam,B+,0
+S023,C135,Practical Test,A-,0
+S023,C151,Assignment,B+,0
+S023,C151,Final Exam,A-,0
+S023,C151,Practical Test,A,0
+S023,C190,Assignment,A-,0
+S023,C190,Final Exam,B,0
+S023,C190,Practical Test,B+,0
+S024,C124,Assignment,B+,0
+S024,C124,Final Exam,A-,0
+S024,C124,Practical Test,A,0
+S024,C141,Assignment,A,0
+S024,C141,Final Exam,B+,0
+S024,C141,Practical Test,A-,0
+S024,C147,Assignment,B,0
+S024,C147,Final Exam,B+,0
+S024,C147,Practical Test,A,0
+S024,C160,Assignment,A-,0
+S024,C160,Final Exam,A,0
+S024,C160,Practical Test,B+,0
+S024,C170,Assignment,B+,0
+S024,C170,Final Exam,A-,0
+S024,C170,Practical Test,A,0
+S025,C125,Assignment,B,0
+S025,C125,Final Exam,C+,0
+S025,C125,Class Test,B-,0
+S025,C146,Assignment,C+,0
+S025,C146,Final Exam,B,0
+S025,C146,Class Test,C+,0
+S025,C152,Assignment,B-,0
+S025,C152,Final Exam,C+,0
+S025,C152,Class Test,B,0
+S025,C101,Assignment,C,0
+S025,C101,Final Exam,B-,0
+S025,C101,Class Test,C+,0
+S025,C181,Assignment,C+,0
+S025,C181,Final Exam,B,0
+S025,C181,Class Test,B-,0
+S026,C126,Assignment,A-,0
+S026,C126,Final Exam,A,0
+S026,C126,Practical Test,B+,0
+S026,C151,Assignment,B,0
+S026,C151,Final Exam,B+,0
+S026,C151,Practical Test,A-,0
+S026,C164,Assignment,A,0
+S026,C164,Final Exam,B+,0
+S026,C164,Practical Test,A-,0
+S026,C190,Assignment,B+,0
+S026,C190,Final Exam,A-,0
+S026,C190,Practical Test,A,0
+S026,C169,Assignment,A-,0
+S026,C169,Final Exam,B,0
+S026,C169,Practical Test,F,2
+S027,C127,Assignment,A-,0
+S027,C127,Final Exam,B+,0
+S027,C127,Class Test,A,0
+S027,C128,Assignment,B,0
+S027,C128,Final Exam,B+,0
+S027,C128,Class Test,A-,0
+S027,C134,Assignment,A,0
+S027,C134,Final Exam,B+,0
+S027,C134,Class Test,A-,0
+S027,C155,Assignment,B+,0
+S027,C155,Final Exam,A-,0
+S027,C155,Class Test,A,0
+S027,C199,Assignment,A-,0
+S027,C199,Final Exam,B,0
+S027,C199,Class Test,B+,0
+S028,C128,Assignment,B,0
+S028,C128,Final Exam,B+,0
+S028,C128,Class Test,A-,0
+S028,C134,Assignment,A,0
+S028,C134,Final Exam,B+,0
+S028,C134,Class Test,A-,0
+S028,C155,Assignment,B+,0
+S028,C155,Final Exam,A-,0
+S028,C155,Class Test,A,0
+S028,C199,Assignment,A-,0
+S028,C199,Final Exam,B,0
+S028,C199,Class Test,B+,0
+S028,C144,Assignment,B,0
+S028,C144,Final Exam,B+,0
+S028,C144,Class Test,A-,0
+S029,C129,Assignment,A,0
+S029,C129,Final Exam,B+,0
+S029,C129,Class Test,A-,0
+S029,C142,Assignment,B+,0
+S029,C142,Final Exam,A-,0
+S029,C142,Class Test,A,0
+S029,C158,Assignment,B,0
+S029,C158,Final Exam,B+,0
+S029,C158,Class Test,A,0
+S029,C162,Assignment,A-,0
+S029,C162,Final Exam,A,0
+S029,C162,Class Test,B+,0
+S029,C194,Assignment,B+,0
+S029,C194,Final Exam,A-,0
+S029,C194,Class Test,A,0
+S030,C130,Assignment,B,0
+S030,C130,Final Exam,B+,0
+S030,C130,Class Test,A-,0
+S030,C138,Assignment,A,0
+S030,C138,Final Exam,B,0
+S030,C138,Class Test,B+,0
+S030,C165,Assignment,B+,0
+S030,C165,Final Exam,A-,0
+S030,C165,Class Test,A,0
+S030,C169,Assignment,A-,0
+S030,C169,Final Exam,B,0
+S030,C169,Class Test,B+,0
+S030,C176,Assignment,B,0
+S030,C176,Final Exam,B+,0
+S030,C176,Class Test,F,2
+S031,C131,Assignment,A,0
+S031,C131,Final Exam,B,0
+S031,C131,Class Test,B+,0
+S031,C138,Assignment,B+,0
+S031,C138,Final Exam,A-,0
+S031,C138,Class Test,A,0
+S031,C165,Assignment,A-,0
+S031,C165,Final Exam,B,0
+S031,C165,Class Test,B+,0
+S031,C169,Assignment,B,0
+S031,C169,Final Exam,B+,0
+S031,C169,Class Test,A-,0
+S031,C176,Assignment,A,0
+S031,C176,Final Exam,B,0
+S031,C176,Class Test,B+,0
+S032,C132,Assignment,A-,0
+S032,C132,Final Exam,A,0
+S032,C132,Class Test,B+,0
+S032,C136,Assignment,B,0
+S032,C136,Final Exam,B+,0
+S032,C136,Class Test,A-,0
+S032,C154,Assignment,A,0
+S032,C154,Final Exam,B+,0
+S032,C154,Class Test,A-,0
+S032,C175,Assignment,B+,0
+S032,C175,Final Exam,A-,0
+S032,C175,Class Test,A,0
+S032,C185,Assignment,A-,0
+S032,C185,Final Exam,B,0
+S032,C185,Class Test,B+,0
+S033,C133,Assignment,B+,0
+S033,C133,Final Exam,A-,0
+S033,C133,Class Test,A,0
+S033,C143,Assignment,A,0
+S033,C143,Final Exam,B+,0
+S033,C143,Class Test,A-,0
+S033,C150,Assignment,B,0
+S033,C150,Final Exam,B+,0
+S033,C150,Class Test,A,0
+S033,C163,Assignment,A-,0
+S033,C163,Final Exam,A,0
+S033,C163,Class Test,B+,0
+S033,C174,Assignment,B+,0
+S033,C174,Final Exam,A-,0
+S033,C174,Class Test,A,0
+S034,C134,Assignment,A,0
+S034,C134,Final Exam,B+,0
+S034,C134,Class Test,A-,0
+S034,C155,Assignment,B+,0
+S034,C155,Final Exam,A-,0
+S034,C155,Class Test,A,0
+S034,C199,Assignment,A-,0
+S034,C199,Final Exam,B,0
+S034,C199,Class Test,B+,0
+S034,C144,Assignment,B,0
+S034,C144,Final Exam,B+,0
+S034,C144,Class Test,F,2
+S034,C170,Assignment,A,0
+S034,C170,Final Exam,B+,0
+S034,C170,Class Test,D,1
+S035,C135,Assignment,C+,0
+S035,C135,Final Exam,B,0
+S035,C135,Practical Test,C+,0
+S035,C151,Assignment,B,0
+S035,C151,Final Exam,C+,0
+S035,C151,Practical Test,B-,0
+S035,C164,Assignment,C+,0
+S035,C164,Final Exam,B-,0
+S035,C164,Practical Test,B,0
+S035,C190,Assignment,B-,0
+S035,C190,Final Exam,C+,0
+S035,C190,Practical Test,F,2
+S035,C169,Assignment,C,0
+S035,C169,Final Exam,B-,0
+S035,C169,Practical Test,D,1
+S035,C137,Assignment,D,3
+S035,C137,Final Exam,C+,0
+S035,C137,Practical Test,B-,0
+S035,C102,Assignment,C,0
+S035,C102,Final Exam,F,1
+S035,C102,Practical Test,B-,0
+S035,C104,Assignment,B-,0
+S035,C104,Final Exam,D,2
+S035,C104,Practical Test,C+,0
+S036,C136,Assignment,A-,0
+S036,C136,Final Exam,A,0
+S036,C136,Class Test,B+,0
+S036,C154,Assignment,B,0
+S036,C154,Final Exam,B+,0
+S036,C154,Class Test,A-,0
+S036,C175,Assignment,A,0
+S036,C175,Final Exam,B+,0
+S036,C175,Class Test,A-,0
+S036,C185,Assignment,B+,0
+S036,C185,Final Exam,A-,0
+S036,C185,Class Test,A,0
+S036,C188,Assignment,A-,0
+S036,C188,Final Exam,B,0
+S036,C188,Class Test,B+,0
+S037,C137,Assignment,C+,0
+S037,C137,Final Exam,B,0
+S037,C137,Practical Test,C+,0
+S037,C173,Assignment,B,0
+S037,C173,Final Exam,C+,0
+S037,C173,Practical Test,B-,0
+S037,C196,Assignment,C+,0
+S037,C196,Final Exam,B-,0
+S037,C196,Practical Test,B,0
+S037,C152,Assignment,B-,0
+S037,C152,Final Exam,C+,0
+S037,C152,Practical Test,B-,0
+S037,C158,Assignment,C,0
+S037,C158,Final Exam,B-,0
+S037,C158,Practical Test,F,2
+S038,C138,Assignment,A,0
+S038,C138,Final Exam,B,0
+S038,C138,Class Test,B+,0
+S038,C165,Assignment,B+,0
+S038,C165,Final Exam,A-,0
+S038,C165,Class Test,A,0
+S038,C169,Assignment,A-,0
+S038,C169,Final Exam,B,0
+S038,C169,Class Test,B+,0
+S038,C176,Assignment,B,0
+S038,C176,Final Exam,B+,0
+S038,C176,Class Test,A-,0
+S038,C162,Assignment,A,0
+S038,C162,Final Exam,B,0
+S038,C162,Class Test,B+,0
+S039,C139,Assignment,B-,0
+S039,C139,Final Exam,C+,0
+S039,C139,Class Test,B,0
+S039,C161,Assignment,C+,0
+S039,C161,Final Exam,B-,0
+S039,C161,Class Test,C+,0
+S039,C165,Assignment,B,0
+S039,C165,Final Exam,C+,0
+S039,C165,Class Test,B-,0
+S039,C169,Assignment,C+,0
+S039,C169,Final Exam,B,0
+S039,C169,Class Test,C+,0
+S040,C140,Assignment,B,0
+S040,C140,Final Exam,C+,0
+S040,C140,Practical Test,B-,0
+S040,C171,Assignment,C+,0
+S040,C171,Final Exam,B-,0
+S040,C171,Practical Test,B,0
+S040,C177,Assignment,B-,0
+S040,C177,Final Exam,C+,0
+S040,C177,Practical Test,B-,0
+S040,C191,Assignment,C,0
+S040,C191,Final Exam,B-,0
+S040,C191,Practical Test,D,1
+S041,C141,Assignment,A-,0
+S041,C141,Final Exam,B+,0
+S041,C141,Practical Test,A,0
+S041,C147,Assignment,B,0
+S041,C147,Final Exam,B+,0
+S041,C147,Practical Test,A-,0
+S041,C160,Assignment,A,0
+S041,C160,Final Exam,B+,0
+S041,C160,Practical Test,A-,0
+S041,C170,Assignment,B+,0
+S041,C170,Final Exam,A-,0
+S041,C170,Practical Test,A,0
+S041,C133,Assignment,A-,0
+S041,C133,Final Exam,B,0
+S041,C133,Practical Test,B+,0
+S042,C142,Assignment,B+,0
+S042,C142,Final Exam,A-,0
+S042,C142,Class Test,A,0
+S042,C158,Assignment,B,0
+S042,C158,Final Exam,B+,0
+S042,C158,Class Test,A,0
+S042,C162,Assignment,A-,0
+S042,C162,Final Exam,A,0
+S042,C162,Class Test,B+,0
+S042,C194,Assignment,B+,0
+S042,C194,Final Exam,A-,0
+S042,C194,Class Test,A,0
+S042,C195,Assignment,A-,0
+S042,C195,Final Exam,B,0
+S042,C195,Class Test,B+,0
+S043,C143,Assignment,A,0
+S043,C143,Final Exam,B+,0
+S043,C143,Class Test,A-,0
+S043,C150,Assignment,B,0
+S043,C150,Final Exam,B+,0
+S043,C150,Class Test,A,0
+S043,C163,Assignment,A-,0
+S043,C163,Final Exam,A,0
+S043,C163,Class Test,B+,0
+S043,C174,Assignment,B+,0
+S043,C174,Final Exam,A-,0
+S043,C174,Class Test,A,0
+S043,C182,Assignment,A-,0
+S043,C182,Final Exam,B,0
+S043,C182,Class Test,B+,0
+S044,C144,Assignment,B+,0
+S044,C144,Final Exam,A-,0
+S044,C144,Class Test,A,0
+S044,C150,Assignment,A,0
+S044,C150,Final Exam,B+,0
+S044,C150,Class Test,A-,0
+S044,C163,Assignment,B,0
+S044,C163,Final Exam,B+,0
+S044,C163,Class Test,A,0
+S044,C174,Assignment,A-,0
+S044,C174,Final Exam,A,0
+S044,C174,Class Test,B+,0
+S044,C182,Assignment,B+,0
+S044,C182,Final Exam,A-,0
+S044,C182,Class Test,A,0
+S045,C145,Assignment,C+,0
+S045,C145,Final Exam,B,0
+S045,C145,Class Test,C+,0
+S045,C150,Assignment,B,0
+S045,C150,Final Exam,C+,0
+S045,C150,Class Test,B-,0
+S045,C163,Assignment,C+,0
+S045,C163,Final Exam,B-,0
+S045,C163,Class Test,B,0
+S045,C174,Assignment,B-,0
+S045,C174,Final Exam,C+,0
+S045,C174,Class Test,B-,0
+S045,C182,Assignment,C,0
+S045,C182,Final Exam,B-,0
+S045,C182,Class Test,D,1
+S046,C146,Assignment,C+,0
+S046,C146,Final Exam,B,0
+S046,C146,Class Test,C+,0
+S046,C152,Assignment,B,0
+S046,C152,Final Exam,C+,0
+S046,C152,Class Test,B-,0
+S046,C101,Assignment,C+,0
+S046,C101,Final Exam,B-,0
+S046,C101,Class Test,B,0
+S046,C181,Assignment,B-,0
+S046,C181,Final Exam,C+,0
+S046,C181,Class Test,B-,0
+S046,C187,Assignment,C,0
+S046,C187,Final Exam,B-,0
+S046,C187,Class Test,C+,0
+S047,C147,Assignment,B,0
+S047,C147,Final Exam,B+,0
+S047,C147,Practical Test,A-,0
+S047,C160,Assignment,A,0
+S047,C160,Final Exam,B+,0
+S047,C160,Practical Test,A-,0
+S047,C170,Assignment,B+,0
+S047,C170,Final Exam,A-,0
+S047,C170,Practical Test,A,0
+S047,C133,Assignment,A-,0
+S047,C133,Final Exam,B,0
+S047,C133,Practical Test,B+,0
+S047,C175,Assignment,B,0
+S047,C175,Final Exam,B+,0
+S047,C175,Practical Test,A-,0
+S048,C148,Assignment,C+,0
+S048,C148,Final Exam,B,0
+S048,C148,Class Test,C+,0
+S048,C152,Assignment,B,0
+S048,C152,Final Exam,C+,0
+S048,C152,Class Test,B-,0
+S048,C153,Assignment,C+,0
+S048,C153,Final Exam,B-,0
+S048,C153,Class Test,B,0
+S048,C101,Assignment,B-,0
+S048,C101,Final Exam,C+,0
+S048,C101,Class Test,F,2
+S048,C181,Assignment,D,4
+S048,C181,Final Exam,C+,0
+S048,C181,Class Test,B-,0
+S048,C187,Assignment,B-,0
+S048,C187,Final Exam,D,2
+S048,C187,Class Test,C+,0
+S048,C197,Assignment,C,0
+S048,C197,Final Exam,F,1
+S048,C197,Class Test,B-,0
+S048,C125,Assignment,B-,0
+S048,C125,Final Exam,D,3
+S048,C125,Class Test,C+,0
+S049,C149,Assignment,B+,0
+S049,C149,Final Exam,A-,0
+S049,C149,Practical Test,A,0
+S049,C156,Assignment,A,0
+S049,C156,Final Exam,B+,0
+S049,C156,Practical Test,A-,0
+S049,C159,Assignment,B,0
+S049,C159,Final Exam,B+,0
+S049,C159,Practical Test,A,0
+S049,C170,Assignment,A-,0
+S049,C170,Final Exam,A,0
+S049,C170,Practical Test,B+,0
+S050,C150,Assignment,B,0
+S050,C150,Final Exam,B+,0
+S050,C150,Class Test,A-,0
+S050,C163,Assignment,A,0
+S050,C163,Final Exam,B+,0
+S050,C163,Class Test,A-,0
+S050,C174,Assignment,B+,0
+S050,C174,Final Exam,A-,0
+S050,C174,Class Test,A,0
+S050,C182,Assignment,A-,0
+S050,C182,Final Exam,B,0
+S050,C182,Class Test,B+,0
+S050,C183,Assignment,B,0
+S050,C183,Final Exam,B+,0
+S050,C183,Class Test,A-,0
+S051,C151,Assignment,B+,0
+S051,C151,Final Exam,A-,0
+S051,C151,Practical Test,A,0
+S051,C164,Assignment,A,0
+S051,C164,Final Exam,B+,0
+S051,C164,Practical Test,A-,0
+S051,C190,Assignment,B+,0
+S051,C190,Final Exam,A-,0
+S051,C190,Practical Test,A,0
+S051,C169,Assignment,A-,0
+S051,C169,Final Exam,B,0
+S051,C169,Practical Test,B+,0
+S052,C152,Assignment,B,0
+S052,C152,Final Exam,C+,0
+S052,C152,Class Test,B-,0
+S052,C101,Assignment,C+,0
+S052,C101,Final Exam,B,0
+S052,C101,Class Test,C+,0
+S052,C181,Assignment,B,0
+S052,C181,Final Exam,C+,0
+S052,C181,Class Test,B-,0
+S052,C187,Assignment,C+,0
+S052,C187,Final Exam,B-,0
+S052,C187,Class Test,F,2
+S053,C153,Assignment,C+,0
+S053,C153,Final Exam,B,0
+S053,C153,Class Test,C+,0
+S053,C101,Assignment,B,0
+S053,C101,Final Exam,C+,0
+S053,C101,Class Test,B-,0
+S053,C181,Assignment,C+,0
+S053,C181,Final Exam,B-,0
+S053,C181,Class Test,B,0
+S053,C187,Assignment,B-,0
+S053,C187,Final Exam,C+,0
+S053,C187,Class Test,B-,0
+S054,C154,Assignment,A-,0
+S054,C154,Final Exam,A,0
+S054,C154,Class Test,B+,0
+S054,C175,Assignment,B,0
+S054,C175,Final Exam,B+,0
+S054,C175,Class Test,A-,0
+S054,C185,Assignment,A,0
+S054,C185,Final Exam,B+,0
+S054,C185,Class Test,A-,0
+S054,C188,Assignment,B+,0
+S054,C188,Final Exam,A-,0
+S054,C188,Class Test,A,0
+S055,C155,Assignment,B+,0
+S055,C155,Final Exam,A-,0
+S055,C155,Class Test,A,0
+S055,C199,Assignment,A-,0
+S055,C199,Final Exam,B,0
+S055,C199,Class Test,B+,0
+S055,C144,Assignment,B,0
+S055,C144,Final Exam,B+,0
+S055,C144,Class Test,A-,0
+S055,C170,Assignment,A,0
+S055,C170,Final Exam,B+,0
+S055,C170,Class Test,D,1
+S056,C156,Assignment,A,0
+S056,C156,Final Exam,B+,0
+S056,C156,Practical Test,A-,0
+S056,C159,Assignment,B,0
+S056,C159,Final Exam,B+,0
+S056,C159,Practical Test,A,0
+S056,C170,Assignment,A-,0
+S056,C170,Final Exam,A,0
+S056,C170,Practical Test,B+,0
+S056,C133,Assignment,B,0
+S056,C133,Final Exam,B+,0
+S056,C133,Practical Test,A-,0
+S057,C157,Assignment,C+,0
+S057,C157,Final Exam,B,0
+S057,C157,Class Test,C+,0
+S057,C101,Assignment,B,0
+S057,C101,Final Exam,C+,0
+S057,C101,Class Test,B-,0
+S057,C181,Assignment,C+,0
+S057,C181,Final Exam,B-,0
+S057,C181,Class Test,B,0
+S057,C187,Assignment,B-,0
+S057,C187,Final Exam,C+,0
+S057,C187,Class Test,B-,0
+S058,C158,Assignment,B,0
+S058,C158,Final Exam,B+,0
+S058,C158,Class Test,A,0
+S058,C162,Assignment,A-,0
+S058,C162,Final Exam,A,0
+S058,C162,Class Test,B+,0
+S058,C194,Assignment,B+,0
+S058,C194,Final Exam,A-,0
+S058,C194,Class Test,A,0
+S058,C195,Assignment,A-,0
+S058,C195,Final Exam,B,0
+S058,C195,Class Test,B+,0
+S059,C159,Assignment,B,0
+S059,C159,Final Exam,B+,0
+S059,C159,Practical Test,A,0
+S059,C170,Assignment,A-,0
+S059,C170,Final Exam,A,0
+S059,C170,Practical Test,B+,0
+S059,C133,Assignment,B,0
+S059,C133,Final Exam,B+,0
+S059,C133,Practical Test,A-,0
+S059,C175,Assignment,A,0
+S059,C175,Final Exam,B+,0
+S059,C175,Practical Test,A-,0
+S060,C160,Assignment,A-,0
+S060,C160,Final Exam,A,0
+S060,C160,Practical Test,B+,0
+S060,C170,Assignment,B,0
+S060,C170,Final Exam,B+,0
+S060,C170,Practical Test,A-,0
+S060,C133,Assignment,A,0
+S060,C133,Final Exam,B+,0
+S060,C133,Practical Test,A-,0
+S060,C175,Assignment,B+,0
+S060,C175,Final Exam,A-,0
+S060,C175,Practical Test,A,0
+S061,C161,Assignment,C+,0
+S061,C161,Final Exam,B-,0
+S061,C161,Class Test,C+,0
+S061,C165,Assignment,B,0
+S061,C165,Final Exam,C+,0
+S061,C165,Class Test,B-,0
+S061,C169,Assignment,C+,0
+S061,C169,Final Exam,B,0
+S061,C169,Class Test,C+,0
+S061,C176,Assignment,B-,0
+S061,C176,Final Exam,C+,0
+S061,C176,Class Test,B-,0
+S062,C162,Assignment,A-,0
+S062,C162,Final Exam,A,0
+S062,C162,Class Test,B+,0
+S062,C194,Assignment,B+,0
+S062,C194,Final Exam,A-,0
+S062,C194,Class Test,A,0
+S062,C195,Assignment,A-,0
+S062,C195,Final Exam,B,0
+S062,C195,Class Test,B+,0
+S062,C198,Assignment,B,0
+S062,C198,Final Exam,B+,0
+S062,C198,Class Test,A-,0
+S063,C163,Assignment,A,0
+S063,C163,Final Exam,B+,0
+S063,C163,Class Test,A-,0
+S063,C174,Assignment,B+,0
+S063,C174,Final Exam,A-,0
+S063,C174,Class Test,A,0
+S063,C182,Assignment,A-,0
+S063,C182,Final Exam,B,0
+S063,C182,Class Test,B+,0
+S063,C183,Assignment,B,0
+S063,C183,Final Exam,B+,0
+S063,C183,Class Test,A-,0
+S064,C164,Assignment,B,0
+S064,C164,Final Exam,C+,0
+S064,C164,Practical Test,B-,0
+S064,C190,Assignment,C+,0
+S064,C190,Final Exam,B,0
+S064,C190,Practical Test,C+,0
+S064,C169,Assignment,B,0
+S064,C169,Final Exam,C+,0
+S064,C169,Practical Test,F,2
+S064,C137,Assignment,D,1
+S064,C137,Final Exam,C+,0
+S064,C137,Practical Test,B-,0
+S064,C102,Assignment,C,0
+S064,C102,Final Exam,F,3
+S064,C102,Practical Test,B-,0
+S064,C104,Assignment,B-,0
+S064,C104,Final Exam,D,2
+S064,C104,Practical Test,C+,0
+S064,C155,Assignment,C,0
+S064,C155,Final Exam,F,1
+S064,C155,Practical Test,B-,0
+S065,C165,Assignment,B+,0
+S065,C165,Final Exam,A-,0
+S065,C165,Class Test,A,0
+S065,C169,Assignment,A-,0
+S065,C169,Final Exam,B,0
+S065,C169,Class Test,B+,0
+S065,C176,Assignment,B,0
+S065,C176,Final Exam,B+,0
+S065,C176,Class Test,A-,0
+S065,C162,Assignment,A,0
+S065,C162,Final Exam,B,0
+S065,C162,Class Test,B+,0
+S066,C166,Assignment,C+,0
+S066,C166,Final Exam,B,0
+S066,C166,Class Test,C+,0
+S066,C174,Assignment,B,0
+S066,C174,Final Exam,C+,0
+S066,C174,Class Test,B-,0
+S066,C182,Assignment,C+,0
+S066,C182,Final Exam,B-,0
+S066,C182,Class Test,B,0
+S066,C183,Assignment,B-,0
+S066,C183,Final Exam,C+,0
+S066,C183,Class Test,B-,0
+S067,C167,Assignment,C+,0
+S067,C167,Final Exam,B,0
+S067,C167,Class Test,C+,0
+S067,C101,Assignment,B,0
+S067,C101,Final Exam,C+,0
+S067,C101,Class Test,B-,0
+S067,C181,Assignment,C+,0
+S067,C181,Final Exam,B-,0
+S067,C181,Class Test,B,0
+S067,C187,Assignment,B-,0
+S067,C187,Final Exam,C+,0
+S067,C187,Class Test,B-,0
+S068,C168,Assignment,B+,0
+S068,C168,Final Exam,A-,0
+S068,C168,Class Test,A,0
+S068,C187,Assignment,A,0
+S068,C187,Final Exam,B+,0
+S068,C187,Class Test,A-,0
+S068,C195,Assignment,B,0
+S068,C195,Final Exam,B+,0
+S068,C195,Class Test,A,0
+S068,C198,Assignment,A-,0
+S068,C198,Final Exam,A,0
+S068,C198,Class Test,B+,0
+S069,C169,Assignment,A-,0
+S069,C169,Final Exam,B,0
+S069,C169,Class Test,B+,0
+S069,C176,Assignment,B,0
+S069,C176,Final Exam,B+,0
+S069,C176,Class Test,A-,0
+S069,C162,Assignment,A,0
+S069,C162,Final Exam,B,0
+S069,C162,Class Test,B+,0
+S069,C195,Assignment,B+,0
+S069,C195,Final Exam,A-,0
+S069,C195,Class Test,A,0
+S070,C170,Assignment,B+,0
+S070,C170,Final Exam,A-,0
+S070,C170,Practical Test,A,0
+S070,C133,Assignment,A,0
+S070,C133,Final Exam,B+,0
+S070,C133,Practical Test,A-,0
+S070,C175,Assignment,B,0
+S070,C175,Final Exam,B+,0
+S070,C175,Practical Test,A,0
+S071,C171,Assignment,C+,0
+S071,C171,Final Exam,B-,0
+S071,C171,Practical Test,B,0
+S071,C177,Assignment,B-,0
+S071,C177,Final Exam,C+,0
+S071,C177,Practical Test,B-,0
+S071,C191,Assignment,C,0
+S071,C191,Final Exam,B-,0
+S071,C191,Practical Test,C+,0
+S072,C172,Assignment,B,0
+S072,C172,Final Exam,C+,0
+S072,C172,Practical Test,B-,0
+S072,C177,Assignment,C+,0
+S072,C177,Final Exam,B,0
+S072,C177,Practical Test,C+,0
+S072,C191,Assignment,B,0
+S072,C191,Final Exam,C+,0
+S072,C191,Practical Test,B-,0
+S073,C173,Assignment,B,0
+S073,C173,Final Exam,C+,0
+S073,C173,Practical Test,B-,0
+S073,C196,Assignment,C+,0
+S073,C196,Final Exam,B-,0
+S073,C196,Practical Test,B,0
+S073,C152,Assignment,B-,0
+S073,C152,Final Exam,C+,0
+S073,C152,Practical Test,B-,0
+S073,C158,Assignment,C,0
+S073,C158,Final Exam,B-,0
+S073,C158,Practical Test,C+,0
+S073,C101,Assignment,D,1
+S073,C101,Final Exam,C+,0
+S073,C101,Practical Test,B-,0
+S073,C113,Assignment,B-,0
+S073,C113,Final Exam,D,2
+S073,C113,Practical Test,C+,0
+S073,C120,Assignment,C,0
+S073,C120,Final Exam,F,3
+S073,C120,Practical Test,B-,0
+S073,C158,Assignment,B-,0
+S073,C158,Final Exam,D,1
+S073,C158,Practical Test,C+,0
+S073,C174,Assignment,C,0
+S073,C174,Final Exam,F,2
+S073,C174,Practical Test,B-,0
+S074,C174,Assignment,B+,0
+S074,C174,Final Exam,A-,0
+S074,C174,Class Test,A,0
+S074,C182,Assignment,A-,0
+S074,C182,Final Exam,B,0
+S074,C182,Class Test,B+,0
+S074,C183,Assignment,B,0
+S074,C183,Final Exam,B+,0
+S074,C183,Class Test,A-,0
+S074,C188,Assignment,A,0
+S074,C188,Final Exam,B+,0
+S074,C188,Class Test,A-,0
+S075,C175,Assignment,B,0
+S075,C175,Final Exam,B+,0
+S075,C175,Class Test,A-,0
+S075,C185,Assignment,A,0
+S075,C185,Final Exam,B+,0
+S075,C185,Class Test,A-,0
+S075,C188,Assignment,B+,0
+S075,C188,Final Exam,A-,0
+S075,C188,Class Test,A,0
+S076,C176,Assignment,B,0
+S076,C176,Final Exam,B+,0
+S076,C176,Class Test,A-,0
+S076,C162,Assignment,A,0
+S076,C162,Final Exam,B,0
+S076,C162,Class Test,B+,0
+S076,C195,Assignment,B+,0
+S076,C195,Final Exam,A-,0
+S076,C195,Class Test,A,0
+S077,C177,Assignment,B-,0
+S077,C177,Final Exam,C+,0
+S077,C177,Practical Test,B-,0
+S077,C191,Assignment,C,0
+S077,C191,Final Exam,B-,0
+S077,C191,Practical Test,C+,0
+S078,C178,Assignment,B+,0
+S078,C178,Final Exam,A-,0
+S078,C178,Practical Test,A,0
+S078,C133,Assignment,A,0
+S078,C133,Final Exam,B+,0
+S078,C133,Practical Test,A-,0
+S078,C175,Assignment,B,0
+S078,C175,Final Exam,B+,0
+S078,C175,Practical Test,A,0
+S079,C179,Assignment,C+,0
+S079,C179,Final Exam,B,0
+S079,C179,Practical Test,C+,0
+S079,C190,Assignment,B,0
+S079,C190,Final Exam,C+,0
+S079,C190,Practical Test,B-,0
+S079,C169,Assignment,C+,0
+S079,C169,Final Exam,B-,0
+S079,C169,Practical Test,B,0
+S080,C180,Assignment,B+,0
+S080,C180,Final Exam,A-,0
+S080,C180,Class Test,A,0
+S080,C187,Assignment,A,0
+S080,C187,Final Exam,B+,0
+S080,C187,Class Test,A-,0
+S080,C195,Assignment,B,0
+S080,C195,Final Exam,B+,0
+S080,C195,Class Test,A,0
+S080,C198,Assignment,A-,0
+S080,C198,Final Exam,A,0
+S080,C198,Class Test,B+,0
+S081,C181,Assignment,C+,0
+S081,C181,Final Exam,B,0
+S081,C181,Class Test,C+,0
+S081,C101,Assignment,B,0
+S081,C101,Final Exam,C+,0
+S081,C101,Class Test,B-,0
+S081,C181,Assignment,C+,0
+S081,C181,Final Exam,B-,0
+S081,C181,Class Test,B,0
+S081,C187,Assignment,B-,0
+S081,C187,Final Exam,C+,0
+S081,C187,Class Test,B-,0
+S082,C182,Assignment,A-,0
+S082,C182,Final Exam,B,0
+S082,C182,Class Test,B+,0
+S082,C183,Assignment,B,0
+S082,C183,Final Exam,B+,0
+S082,C183,Class Test,A-,0
+S082,C188,Assignment,A,0
+S082,C188,Final Exam,B+,0
+S082,C188,Class Test,A-,0
+S082,C156,Assignment,D,1
+S082,C156,Final Exam,C+,0
+S082,C156,Class Test,B-,0
+S082,C163,Assignment,B-,0
+S082,C163,Final Exam,D,2
+S082,C163,Class Test,C+,0
+S082,C176,Assignment,C,0
+S082,C176,Final Exam,F,3
+S082,C176,Class Test,B-,0
+S082,C133,Assignment,B-,0
+S082,C133,Final Exam,D,1
+S082,C133,Class Test,C+,0
+S082,C150,Assignment,C,0
+S082,C150,Final Exam,F,2
+S082,C150,Class Test,B-,0
+S083,C183,Assignment,B,0
+S083,C183,Final Exam,B+,0
+S083,C183,Class Test,A-,0
+S083,C188,Assignment,A,0
+S083,C188,Final Exam,B+,0
+S083,C188,Class Test,A-,0
+S083,C156,Assignment,B+,0
+S083,C156,Final Exam,A-,0
+S083,C156,Class Test,A,0
+S084,C184,Assignment,C+,0
+S084,C184,Final Exam,B,0
+S084,C184,Practical Test,B-,0
+S084,C190,Assignment,B,0
+S084,C190,Final Exam,C+,0
+S084,C190,Practical Test,B-,0
+S084,C169,Assignment,C+,0
+S084,C169,Final Exam,B-,0
+S084,C169,Practical Test,B,0
+S085,C185,Assignment,A-,0
+S085,C185,Final Exam,A,0
+S085,C185,Class Test,B+,0
+S085,C188,Assignment,B,0
+S085,C188,Final Exam,B+,0
+S085,C188,Class Test,A-,0
+S086,C186,Assignment,C+,0
+S086,C186,Final Exam,B,0
+S086,C186,Class Test,C+,0
+S086,C188,Assignment,B,0
+S086,C188,Final Exam,C+,0
+S086,C188,Class Test,B-,0
+S086,C156,Assignment,C+,0
+S086,C156,Final Exam,B-,0
+S086,C156,Class Test,B,0
+S087,C187,Assignment,A,0
+S087,C187,Final Exam,B+,0
+S087,C187,Class Test,A-,0
+S087,C195,Assignment,B+,0
+S087,C195,Final Exam,A-,0
+S087,C195,Class Test,A,0
+S087,C198,Assignment,A-,0
+S087,C198,Final Exam,B,0
+S087,C198,Class Test,B+,0
+S088,C188,Assignment,A,0
+S088,C188,Final Exam,B+,0
+S088,C188,Class Test,A-,0
+S088,C156,Assignment,B+,0
+S088,C156,Final Exam,A-,0
+S088,C156,Class Test,A,0
+S089,C189,Assignment,B+,0
+S089,C189,Final Exam,A-,0
+S089,C189,Class Test,A,0
+S089,C156,Assignment,A-,0
+S089,C156,Final Exam,B,0
+S089,C156,Class Test,B+,0
+S090,C190,Assignment,B+,0
+S090,C190,Final Exam,A-,0
+S090,C190,Practical Test,A,0
+S090,C169,Assignment,A-,0
+S090,C169,Final Exam,B,0
+S090,C169,Practical Test,B+,0
+S091,C191,Assignment,C,0
+S091,C191,Final Exam,B-,0
+S091,C191,Practical Test,C+,0
+S092,C192,Assignment,C+,0
+S092,C192,Final Exam,B,0
+S092,C192,Class Test,C+,0
+S092,C156,Assignment,B,0
+S092,C156,Final Exam,C+,0
+S092,C156,Class Test,B-,0
+S092,C163,Assignment,D,1
+S092,C163,Final Exam,C+,0
+S092,C163,Class Test,B-,0
+S092,C176,Assignment,B-,0
+S092,C176,Final Exam,D,2
+S092,C176,Class Test,C+,0
+S092,C133,Assignment,F,1
+S092,C133,Final Exam,F,3
+S092,C133,Class Test,F,1
+S092,C150,Assignment,B-,0
+S092,C150,Final Exam,D,1
+S092,C150,Class Test,C+,0
+S092,C174,Assignment,C,0
+S092,C174,Final Exam,F,2
+S092,C174,Class Test,B-,0
+S093,C193,Assignment,C+,0
+S093,C193,Final Exam,B,0
+S093,C193,Class Test,C+,0
+S093,C101,Assignment,B,0
+S093,C101,Final Exam,C+,0
+S093,C101,Class Test,B-,0
+S093,C181,Assignment,C+,0
+S093,C181,Final Exam,B-,0
+S093,C181,Class Test,B,0
+S094,C194,Assignment,B+,0
+S094,C194,Final Exam,A-,0
+S094,C194,Class Test,A,0
+S094,C195,Assignment,A-,0
+S094,C195,Final Exam,B,0
+S094,C195,Class Test,B+,0
+S094,C198,Assignment,B,0
+S094,C198,Final Exam,B+,0
+S094,C198,Class Test,A-,0
+S095,C195,Assignment,A-,0
+S095,C195,Final Exam,B,0
+S095,C195,Class Test,B+,0
+S095,C198,Assignment,B,0
+S095,C198,Final Exam,B+,0
+S095,C198,Class Test,A-,0
+S096,C196,Assignment,C+,0
+S096,C196,Final Exam,B-,0
+S096,C196,Practical Test,B,0
+S096,C152,Assignment,B-,0
+S096,C152,Final Exam,C+,0
+S096,C152,Practical Test,B-,0
+S096,C158,Assignment,C,0
+S096,C158,Final Exam,B-,0
+S096,C158,Practical Test,C+,0
+S097,C197,Assignment,B+,0
+S097,C197,Final Exam,A-,0
+S097,C197,Class Test,A,0
+S097,C161,Assignment,A,0
+S097,C161,Final Exam,B+,0
+S097,C161,Class Test,A-,0
+S098,C198,Assignment,B,0
+S098,C198,Final Exam,B+,0
+S098,C198,Class Test,A-,0
+S099,C199,Assignment,A-,0
+S099,C199,Final Exam,B,0
+S099,C199,Class Test,B+,0
+S099,C144,Assignment,B,0
+S099,C144,Final Exam,B+,0
+S099,C144,Class Test,A-,0
+S099,C170,Assignment,A,0
+S099,C170,Final Exam,B+,0
+S099,C170,Class Test,A-,0
+S100,C200,Assignment,B-,0
+S100,C200,Final Exam,C+,0
+S100,C200,Class Test,B,0
+S100,C181,Assignment,C+,0
+S100,C181,Final Exam,B,0
+S100,C181,Class Test,C+,0
+S101,C108,Assignment,B+,0
+S101,C108,Final Exam,F,0
+S101,C108,Class Test,F,0
+S101,C110,Assignment,F,0
+S101,C110,Final Exam,F,0
+S101,C110,Class Test,F,1
+S101,C150,Assignment,B,0
+S101,C150,Final Exam,F,0
+S101,C150,Class Test,A,0
+S101,C159,Assignment,A-,0
+S101,C159,Final Exam,A,0
+S101,C159,Class Test,B+,0
